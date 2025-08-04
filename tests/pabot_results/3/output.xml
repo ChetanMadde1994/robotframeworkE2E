@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:19.448608" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo3" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot">
+<test id="s1-s1-t1" name="Validate Child Window Functionality" line="12">
+<kw name="Open Application" type="SETUP">
+<msg time="2025-07-08T17:41:19.769674" level="FAIL">No keyword with name 'Open Application' found.</msg>
+<status status="FAIL" start="2025-07-08T17:41:19.769674" elapsed="0.000000">No keyword with name 'Open Application' found.</status>
+</kw>
+<kw name="Close Application" type="TEARDOWN">
+<msg time="2025-07-08T17:41:19.773048" level="FAIL">No keyword with name 'Close Application' found.</msg>
+<status status="FAIL" start="2025-07-08T17:41:19.772035" elapsed="0.001013">No keyword with name 'Close Application' found.</status>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:19.766671" elapsed="0.006377">Setup failed:
+No keyword with name 'Open Application' found.
+
+Also teardown failed:
+No keyword with name 'Close Application' found.</status>
+</test>
+<doc>Test cases to navigate to the child window and grab the text from it.</doc>
+<status status="FAIL" start="2025-07-08T17:41:19.483144" elapsed="0.290896"/>
+</suite>
+<status status="FAIL" start="2025-07-08T17:41:19.465106" elapsed="0.309933"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="TestDemo3">Tests.TestDemo3</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-08T17:41:19.765675" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot' on line 6: Resource file 'Resource.robot' does not exist.</msg>
+</errors>
+</robot>

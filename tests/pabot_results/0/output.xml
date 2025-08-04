@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:19.470630" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo.robot">
+<test id="s1-s1-t1" name="Validate Login Functionality" line="15">
+<kw name="Open the browser and navigate to the application">
+<kw name="Open Application">
+<msg time="2025-07-08T17:41:19.769674" level="FAIL">No keyword with name 'Open Application' found.</msg>
+<status status="FAIL" start="2025-07-08T17:41:19.769674" elapsed="0.000000">No keyword with name 'Open Application' found.</status>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:19.766671" elapsed="0.003003">No keyword with name 'Open Application' found.</status>
+</kw>
+<kw name="Fill the login form">
+<status status="NOT RUN" start="2025-07-08T17:41:19.769674" elapsed="0.000000"/>
+</kw>
+<kw name="Verify the error message">
+<status status="NOT RUN" start="2025-07-08T17:41:19.772035" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:19.766671" elapsed="0.005364">No keyword with name 'Open Application' found.</status>
+</test>
+<doc>To verify login functionality of the application</doc>
+<status status="FAIL" start="2025-07-08T17:41:19.507734" elapsed="0.265314"/>
+</suite>
+<status status="FAIL" start="2025-07-08T17:41:19.489158" elapsed="0.284882"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="TestDemo">Tests.TestDemo</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-08T17:41:19.765675" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo.robot' on line 5: Resource file 'Resource.robot' does not exist.</msg>
+</errors>
+</robot>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:24.821835" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo5" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot">
+<test id="s1-s1-t1" name="Login with user ${username} and password ${password}" line="15">
+<kw name="Validate Login with Valid Credentials">
+<kw name="Open Application">
+<msg time="2025-07-08T17:41:25.207195" level="FAIL">No keyword with name 'Open Application' found.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<status status="FAIL" start="2025-07-08T17:41:25.206193" elapsed="0.001002">No keyword with name 'Open Application' found.</status>
+</kw>
+<kw name="Fill Login Form">
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="NOT RUN" start="2025-07-08T17:41:25.210197" elapsed="0.000000"/>
+</kw>
+<arg>abc</arg>
+<arg>xyz</arg>
+<doc>Test case to validate login with valid credentials.</doc>
+<status status="FAIL" start="2025-07-08T17:41:25.204191" elapsed="0.006006">No keyword with name 'Open Application' found.</status>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:25.203194" elapsed="0.007003">No keyword with name 'Open Application' found.</status>
+</test>
+<doc>Test cases to validate login functionality with different credentials from csv file</doc>
+<status status="FAIL" start="2025-07-08T17:41:24.868630" elapsed="0.343563"/>
+</suite>
+<status status="FAIL" start="2025-07-08T17:41:24.841552" elapsed="0.370641"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="TestDemo5">Tests.TestDemo5</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-08T17:41:25.199194" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot' on line 5: Resource file 'Resource.robot' does not exist.</msg>
+<msg time="2025-07-08T17:41:25.200193" level="ERROR">[ DataDriver ] Error in robot file:
+  File "C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot", line 0</msg>
+<msg time="2025-07-08T17:41:25.200193" level="ERROR">In source file:
+  File "Data.csv", line 0</msg>
+<msg time="2025-07-08T17:41:25.201191" level="ERROR">Calling method '_start_suite' of listener 'DataDriver' failed: FileNotFoundError: File attribute was not a full path. Tried to find C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\Data.csv but file does not exist.</msg>
+</errors>
+</robot>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:19.441685" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo2" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo2.robot">
+<test id="s1-s1-t1" name="Verify the login form" line="23">
+<kw name="Open Application">
+<msg time="2025-07-08T17:41:19.761159" level="FAIL">No keyword with name 'Open Application' found.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<status status="FAIL" start="2025-07-08T17:41:19.761159" elapsed="0.000000">No keyword with name 'Open Application' found.</status>
+</kw>
+<kw name="Fill the login details and form">
+<status status="NOT RUN" start="2025-07-08T17:41:19.763671" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:19.759160" elapsed="0.004511">No keyword with name 'Open Application' found.</status>
+</test>
+<doc>To verify login functionality of the application</doc>
+<status status="FAIL" start="2025-07-08T17:41:19.480143" elapsed="0.284531"/>
+</suite>
+<status status="FAIL" start="2025-07-08T17:41:19.462762" elapsed="0.302913"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="TestDemo2">Tests.TestDemo2</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-08T17:41:19.758159" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo2.robot' on line 6: Resource file 'Resource.robot' does not exist.</msg>
+</errors>
+</robot>

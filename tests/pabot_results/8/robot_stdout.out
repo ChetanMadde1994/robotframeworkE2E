@@ -1,0 +1,14 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.TestDemo6 :: Add items to cart and proceed to checkout.                 
+==============================================================================
+Validate Login with Valid Credentials                                 | PASS |
+------------------------------------------------------------------------------
+Tests.TestDemo6 :: Add items to cart and proceed to checkout.         | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Tests                                                                 | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\pabot_results\8\output.xml

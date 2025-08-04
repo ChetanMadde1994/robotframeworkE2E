@@ -1,0 +1,2 @@
+[ ERROR ] Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo4.robot' on line 4: Library 'customLibrary\Hello.py' does not exist.
+[ ERROR ] Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo4.robot' on line 6: Resource file 'Resource.robot' does not exist.

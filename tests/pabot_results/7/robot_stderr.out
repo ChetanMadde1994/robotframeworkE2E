@@ -1,0 +1,6 @@
+[ ERROR ] Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot' on line 5: Resource file 'Resource.robot' does not exist.
+[ ERROR ] [ DataDriver ] Error in robot file:
+  File "C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot", line 0
+[ ERROR ] In source file:
+  File "Data.csv", line 0
+[ ERROR ] Calling method '_start_suite' of listener 'DataDriver' failed: FileNotFoundError: File attribute was not a full path. Tried to find C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\Data.csv but file does not exist.

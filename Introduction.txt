@@ -1,0 +1,61 @@
+
+# Python Installation
+    # To install Python, follow these steps:
+    1. Download the latest version of Python from the official website: https://www.python.org/downloads/
+    2. Run the installer and follow the prompts to complete the installation.
+    # After installation, verify it by running the following command in your terminal or command prompt:
+    python --version
+
+#Setting Up Environment Variables
+    # On Windows, you may need to add Python to your PATH environment variable:
+    # 1. Right-click on 'This PC' or 'Computer' and select 'Properties'.
+    # 2. Click on 'Advanced system settings'.
+    # 3. Click on 'Environment Variables'.
+    # 4. Under 'System variables', find the 'Path' variable and click 'Edit'.
+    # 5. Add the path to your Python installation (e.g., C:\Python39) and the Scripts directory (e.g., C:\Python39\Scripts).
+    # On macOS or Linux, you can add Python to your PATH by editing your shell configuration file (e.g., .bashrc, .bash_profile, or .zshrc):
+    export PATH="/usr/local/bin/python3:$PATH"
+    # After editing the file, run `source ~/.bashrc` or `source ~/.zshrc` to apply the changes.
+
+
+
+# Pycharm Installation
+    # To install PyCharm, follow these steps:
+    1. Download PyCharm from the official JetBrains website: https://www.jetbrains.com/pycharm/download/
+    2. Choose the Community edition for free use or the Professional edition for additional features.
+    3. Run the installer and follow the prompts to complete the installation.
+    # After installation, open PyCharm and create a new project to start coding in Python.
+
+# Pip Installation
+    # Pip is included with Python installations starting from version 3.4. To check if pip is installed, run:
+    pip --version
+    # If pip is not installed, you can install it by downloading get-pip.py from https://bootstrap.pypa.io/get-pip.py
+    # and running the following command:
+    python get-pip.py
+    # To upgrade pip to the latest version, run:
+    pip install --upgrade pip
+
+#Robot Framework Installation
+    # To install Robot Framework, follow these steps:
+    pip install robotframework
+    # To verify the installation, run:
+    robot --version
+
+
+# Install Hyper robot framework plugin
+    # To install the Hyper plugin for Robot Framework in PyCharm, follow these steps:
+    1. Open PyCharm and go to `File` > `Settings` (or `PyCharm` > `Preferences` on macOS).
+    2. In the left sidebar, select `Plugins`.
+    3. Click on the `Marketplace` tab and search for "Hyper".
+    4. Click the `Install` button next to the Hyper plugin.
+    5. Restart PyCharm to activate the plugin.
+    # After installation, you can create a new Robot Framework project and start writing tests using the Hyper plugin features.
+
+# Install Robot Framework Selenium Library
+    # To install the Robot Framework Selenium Library, follow these steps:
+    pip install robotframework-seleniumlibrary
+    # This library provides keywords for web testing using Selenium WebDriver.
+    # To verify the installation, run:
+    python -m robot --version
+    # You can now use the Selenium Library in your Robot Framework test cases.
+

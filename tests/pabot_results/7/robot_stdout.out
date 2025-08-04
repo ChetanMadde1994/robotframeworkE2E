@@ -1,0 +1,29 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.TestDemo5 :: Test cases to validate login functionality with differen...
+==============================================================================
+Login with user ${username} and password ${password}                    
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot:15
+    T:  Login with user ${username} and password ${password}    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot:15
+      Validate Login with Valid Credentials    abc    xyz
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo5.robot:22
+      Open Application    ${BASE_URL}    ${DEFAULT_BROWSER}
+      |  ${BASE_URL} = https://rahulshettyacademy.com/loginpagePractise/ (str)
+      |  ${DEFAULT_BROWSER} = Chrome (str)
+______________________________________________________________________________
+| FAIL |
+No keyword with name 'Open Application' found.
+------------------------------------------------------------------------------
+Tests.TestDemo5 :: Test cases to validate login functionality with... | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\pabot_results\7\output.xml

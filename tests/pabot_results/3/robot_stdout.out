@@ -1,0 +1,37 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.TestDemo3 :: Test cases to navigate to the child window and grab the ...
+==============================================================================
+Validate Child Window Functionality                                     
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot:12
+    T:  Validate Child Window Functionality    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot:7
+      Open Application    
+______________________________________________________________________________
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot:12
+    T:  Validate Child Window Functionality    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo3.robot:8
+      Close Application    
+______________________________________________________________________________
+| FAIL |
+Setup failed:
+No keyword with name 'Open Application' found.
+
+Also teardown failed:
+No keyword with name 'Close Application' found.
+------------------------------------------------------------------------------
+Tests.TestDemo3 :: Test cases to navigate to the child window and ... | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\pabot_results\3\output.xml

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-04T17:05:15.961432" rpa="false" schemaversion="5">
+<suite id="s1" name="TestDemo6" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\TestDemo6.robot">
+<test id="s1-t1" name="Validate Login with Valid Credentials" line="14">
+<kw name="Validate Login with Valid Credentials">
+<kw name="Open Application" owner="Resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-07-04T17:05:16.222358" level="INFO">Opening browser 'Chrome' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-04T17:05:16.221358" elapsed="4.536227"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-07-04T17:05:20.757585" elapsed="0.029494"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>${TIMEOUT}</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-07-04T17:05:20.787079" elapsed="0.000996"/>
+</kw>
+<arg>${BASE_URL}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<status status="PASS" start="2025-07-04T17:05:16.221358" elapsed="4.566717"/>
+</kw>
+<kw name="Fill Login Form" owner="Resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-04T17:05:20.789081" level="INFO">Typing text 'rahulshettyacademy' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-04T17:05:20.789081" elapsed="0.127655"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-04T17:05:20.916736" level="INFO">Typing text 'learning' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-04T17:05:20.916736" elapsed="0.123589"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-07-04T17:05:21.041325" level="INFO">Clicking button 'id=signInBtn'.</msg>
+<arg>id=signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-04T17:05:21.041325" elapsed="0.056823"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-07-04T17:05:20.788075" elapsed="0.310073"/>
+</kw>
+<kw name="Add Items To Cart And Checkout" owner="Hello">
+<msg time="2025-07-04T17:05:23.786383" level="INFO">Clicking element 'xpath:(//*[@class='card-footer']/button)[1]'.</msg>
+<arg>${listOfProducts}</arg>
+<status status="PASS" start="2025-07-04T17:05:21.098148" elapsed="2.781388"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-07-04T17:05:33.879853" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-07-04T17:05:23.879536" elapsed="10.000317"/>
+</kw>
+<doc>Test case to validate login with valid credentials.</doc>
+<status status="PASS" start="2025-07-04T17:05:16.221358" elapsed="17.658495"/>
+</kw>
+<status status="PASS" start="2025-07-04T17:05:16.220353" elapsed="17.660486"/>
+</test>
+<doc>Add items to cart and proceed to checkout.</doc>
+<status status="PASS" start="2025-07-04T17:05:15.963432" elapsed="17.919915"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="TestDemo6">TestDemo6</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

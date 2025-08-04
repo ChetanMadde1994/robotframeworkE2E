@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:24.738251" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo6" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo6.robot">
+<test id="s1-s1-t1" name="Validate Login with Valid Credentials" line="18">
+<kw name="Open Application" owner="GenericResource" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:25.148469" level="INFO">Opening browser 'Firefox' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-08T17:41:25.148469" elapsed="7.196399"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-07-08T17:41:32.344868" elapsed="0.272032"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>${TIMEOUT}</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-07-08T17:41:32.616900" elapsed="0.004530"/>
+</kw>
+<status status="PASS" start="2025-07-08T17:41:25.147470" elapsed="7.473960"/>
+</kw>
+<kw name="Validate Login with Valid Credentials">
+<kw name="Open Application" owner="GenericResource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:32.623942" level="INFO">Opening browser 'Firefox' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-08T17:41:32.622936" elapsed="7.663811"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-07-08T17:41:40.287760" elapsed="0.307818"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>${TIMEOUT}</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-07-08T17:41:40.595578" elapsed="0.013186"/>
+</kw>
+<arg>${BASE_URL}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<status status="PASS" start="2025-07-08T17:41:32.622936" elapsed="7.986828"/>
+</kw>
+<kw name="Fill Login Form" owner="LoginPage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:40.612763" level="INFO">Typing text 'rahulshettyacademy' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:40.611765" elapsed="0.319763"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:40.933527" level="INFO">Typing text 'learning' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:40.932529" elapsed="0.058314"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:40.991839" level="INFO">Clicking button 'id=signInBtn'.</msg>
+<arg>id=signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:40.991839" elapsed="0.252479"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-07-08T17:41:40.610764" elapsed="0.634063"/>
+</kw>
+<kw name="Add Items To Cart And Checkout" owner="Hello">
+<msg time="2025-07-08T17:41:43.322284" level="INFO">Clicking element 'xpath:(//*[@class='card-footer']/button[1])'.</msg>
+<arg>${listOfProducts}</arg>
+<status status="PASS" start="2025-07-08T17:41:41.244827" elapsed="2.449948"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-07-08T17:41:45.695231" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-07-08T17:41:43.694775" elapsed="2.000456"/>
+</kw>
+<kw name="Place Order" owner="CheckOutPage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=a[class="nav-link btn btn-primary"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:45.697252" elapsed="0.046439"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:45.744692" level="INFO">Clicking element 'css=a[class="nav-link btn btn-primary"]'.</msg>
+<arg>css=a[class="nav-link btn btn-primary"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:45.743691" elapsed="0.285163"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=button[class="btn btn-success"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.028854" elapsed="0.028976"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:46.058931" level="INFO">Clicking button 'css=button[class="btn btn-success"]'.</msg>
+<arg>css=button[class="btn btn-success"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.057830" elapsed="0.249294"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=input#country</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.307124" elapsed="0.017831"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:46.325995" level="INFO">Clicking element 'country'.</msg>
+<arg>country</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.325995" elapsed="0.231073"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:46.558071" level="INFO">Typing text 'Ind' into text field 'css=input#country'.</msg>
+<arg>css=input#country</arg>
+<arg>Ind</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.557068" elapsed="0.027689"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=.suggestions &gt; ul &gt; li</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:46.584757" elapsed="5.025107"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:51.610866" level="INFO">Clicking element 'css=.suggestions &gt; ul &gt; li'.</msg>
+<arg>css=.suggestions &gt; ul &gt; li</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:51.609864" elapsed="0.271544"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=label[for='checkbox2']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:51.881408" elapsed="0.021252"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:51.903641" level="INFO">Clicking element 'css=label[for='checkbox2']'.</msg>
+<arg>css=label[for='checkbox2']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:51.902660" elapsed="0.224383"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:52.128039" level="INFO">Clicking element 'css=input[value='Purchase']'.</msg>
+<arg>css=input[value='Purchase']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:52.127043" elapsed="0.246328"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css=div[class="alert alert-success alert-dismissible"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-08T17:41:52.373371" elapsed="0.027156"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-07-08T17:41:52.419276" level="INFO">${message} = ×
+Success! Thank you! Your order will be delivered in next few weeks :-).</msg>
+<var>${message}</var>
+<arg>css=div[class="alert alert-success alert-dismissible"]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-08T17:41:52.400527" elapsed="0.019692"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${message}</arg>
+<arg>Thank you! Your order will be delivered in next few weeks :-).</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-07-08T17:41:52.420219" elapsed="0.001076"/>
+</kw>
+<doc>Place the order after adding items to the cart.</doc>
+<status status="PASS" start="2025-07-08T17:41:45.696243" elapsed="6.725052"/>
+</kw>
+<doc>Test case to validate login with valid credentials.</doc>
+<status status="PASS" start="2025-07-08T17:41:32.621430" elapsed="19.799865"/>
+</kw>
+<kw name="Close Application" owner="GenericResource" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-07-08T17:41:52.422303" elapsed="3.356147"/>
+</kw>
+<status status="PASS" start="2025-07-08T17:41:52.421295" elapsed="3.357155"/>
+</kw>
+<status status="PASS" start="2025-07-08T17:41:25.146471" elapsed="30.632979"/>
+</test>
+<doc>Add items to cart and proceed to checkout.</doc>
+<status status="PASS" start="2025-07-08T17:41:24.785042" elapsed="30.995409"/>
+</suite>
+<status status="PASS" start="2025-07-08T17:41:24.758945" elapsed="31.024625"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="1" fail="0" skip="0" id="s1-s1" name="TestDemo6">Tests.TestDemo6</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

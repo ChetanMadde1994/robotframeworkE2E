@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2025-07-08T17:41:24.701181" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests">
+<suite id="s1-s1" name="TestDemo4" source="C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo4.robot">
+<test id="s1-s1-t1" name="Valid Credentials" line="16">
+<kw name="Validate Login with Valid Credentials">
+<kw name="Open Application">
+<msg time="2025-07-08T17:41:25.116346" level="FAIL">No keyword with name 'Open Application' found.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${DEFAULT_BROWSER}</arg>
+<status status="FAIL" start="2025-07-08T17:41:25.116346" elapsed="0.001011">No keyword with name 'Open Application' found.</status>
+</kw>
+<kw name="Fill Login Form">
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="NOT RUN" start="2025-07-08T17:41:25.119360" elapsed="0.000000"/>
+</kw>
+<kw name="Greet">
+<status status="NOT RUN" start="2025-07-08T17:41:25.121364" elapsed="0.000000"/>
+</kw>
+<arg>rahulshettyacademy</arg>
+<arg>learning</arg>
+<doc>Test case to validate login with valid credentials.</doc>
+<status status="FAIL" start="2025-07-08T17:41:25.112249" elapsed="0.009115">No keyword with name 'Open Application' found.</status>
+</kw>
+<status status="FAIL" start="2025-07-08T17:41:25.111243" elapsed="0.011122">No keyword with name 'Open Application' found.</status>
+</test>
+<doc>Test cases to validate login functionality with different credentials.</doc>
+<status status="FAIL" start="2025-07-08T17:41:24.763069" elapsed="0.361334"/>
+</suite>
+<status status="FAIL" start="2025-07-08T17:41:24.741251" elapsed="0.384163"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="TestDemo4">Tests.TestDemo4</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-08T17:41:25.109241" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo4.robot' on line 4: Library 'customLibrary\Hello.py' does not exist.</msg>
+<msg time="2025-07-08T17:41:25.110243" level="ERROR">Error in file 'C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo4.robot' on line 6: Resource file 'Resource.robot' does not exist.</msg>
+</errors>
+</robot>

@@ -1,0 +1,4 @@
+*** Test Cases ***,username,password
+Invalid UserName,rahulshettyacademy_invalid,learning
+Invalid Password,rahulshettyacademy,learning_invalid
+Valid Credentials,rahulshettyacademy,learning

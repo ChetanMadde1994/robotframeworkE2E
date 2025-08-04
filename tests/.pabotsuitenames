@@ -1,0 +1,13 @@
+datasources:8977d4cb195bf6739ad58d5ae46cb545ca8760d6
+commandlineoptions:65f95c924ba97541f47949701c4e3c51192a5b43
+suitesfrom:no-suites-from-option
+file:76e1120de9ead2b632cfe3002467196776368652
+--test Tests.TestDemo.Validate Login Functionality
+--test Tests.TestDemo2.Validate Login Functionality
+--test Tests.TestDemo2.Verify the login form
+--test Tests.TestDemo3.Validate Child Window Functionality
+--test Tests.TestDemo4.Invalid UserName
+--test Tests.TestDemo4.Invalid Password
+--test Tests.TestDemo4.Valid Credentials
+--test Tests.TestDemo5.Login with user ${username} and password ${password}
+--test Tests.TestDemo6.Validate Login with Valid Credentials

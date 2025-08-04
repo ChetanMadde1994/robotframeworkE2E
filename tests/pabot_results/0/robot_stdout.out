@@ -1,0 +1,27 @@
+==============================================================================
+Tests                                                                         
+==============================================================================
+Tests.TestDemo :: To verify login functionality of the application            
+==============================================================================
+Validate Login Functionality                                            
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo.robot:15
+    T:  Validate Login Functionality    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo.robot:16
+      Open the browser and navigate to the application    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\TestDemo.robot:23
+      Open Application    
+______________________________________________________________________________
+| FAIL |
+No keyword with name 'Open Application' found.
+------------------------------------------------------------------------------
+Tests.TestDemo :: To verify login functionality of the application    | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Tests                                                                 | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Dell\PycharmProjects\RobotFrameworkE2E\tests\pabot_results\0\output.xml
